@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snapmenu Message Power</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="logo-title">
+            <span style="color: red;">Snap</span><span style="color: green;">Menu</span> Message Power
+        </h1>
+        
+        <div class="upload-section">
+            <input type="file" id="csvUpload" accept=".csv" />
+            <button id="startButton">Start Sending</button>
+        </div>
+
+        <div class="csv-note">
+            <p><strong>Note:</strong> Upload a CSV file with the following headings:</p>
+            <ul>
+                <li><strong>Customer_Name:</strong> The name of the customer (optional, for reference).</li>
+                <li><strong>Phone_Number:</strong> The recipient's phone number in international format (e.g., +1234567890). Include the country code.</li>
+                <li><strong>Message:</strong> The text message to send to each recipient.</li>
+            </ul>
+            <p>Example CSV format:</p>
+            <pre>Customer_Name,Phone_Number,Message
+John Doe,+1234567890,Hello there!
+Jane Smith,+0987654321,How are you?</pre>
+        </div>
+
+        <div id="loginSection" style="display: none; margin: 20px 0;">
+            <h3>WhatsApp Login</h3>
+            <div id="qrPlaceholder">Scan QR Code to Login (Placeholder)</div>
+        </div>
+        
+        <div class="status">
+            <p>Messages Sent: <span id="messageCount">0</span></p>
+            <p>Status: <span id="processingStatus">Idle</span></p>
+            <p>Time: <span id="currentTime">00:00:00</span></p>
+        </div>
+        
+        <div id="progressDetails">
+            <h3>Details</h3>
+            <ul id="messageList"></ul>
+        </div>
+        
+        <button id="stopButton" style="display: none;">Stop</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
