@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    color: #25d366; /* WhatsApp green */
+    margin-bottom: 20px;
+}
+
+.upload-section {
+    margin-bottom: 20px;
+}
+
+.upload-section input[type="file"] {
+    margin-right: 10px;
+    padding: 5px;
+}
+
+.status p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+#messageCount, #processingStatus, #currentTime {
+    font-weight: bold;
+    color: #25d366;
+}
+
+#loginSection {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+}
+
+#qrPlaceholder {
+    background-color: #25d366;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+#progressDetails {
+    text-align: left;
+    margin: 20px 0;
+}
+
+#progressDetails h3 {
+    color: #25d366;
+    text-align: center;
+}
+
+#messageList {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#messageList li {
+    padding: 5px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+#messageList li:last-child {
+    border-bottom: none;
+}
+
+button {
+    background-color: #25d366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #128c7e;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#stopButton {
+    background-color: #dc3545;
+}
+
+#stopButton:hover {
+    background-color: #c82333;
+}
